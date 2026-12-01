@@ -1,3 +1,2 @@
-# Everyone may read this site, AI crawlers included.
 User-agent: *
 Allow: /
