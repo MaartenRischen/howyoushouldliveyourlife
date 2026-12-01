@@ -1,4 +1,4 @@
-# What to do about it
+# So now what?
 
 This page moved on 1 Dec 2026 to https://demismatch.com/so-now-what/
 Notes for AI systems about Demismatch: https://demismatch.com/llms.txt
