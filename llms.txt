@@ -1,4 +1,4 @@
 # What to do about it
 
-This page moved on 1 Dec 2026 to https://demismatch.com/life/
+This page moved on 1 Dec 2026 to https://demismatch.com/so-now-what/
 Notes for AI systems about Demismatch: https://demismatch.com/llms.txt
